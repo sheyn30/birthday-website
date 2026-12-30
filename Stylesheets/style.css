@@ -246,3 +246,56 @@ h1 {
         height: 105px;
     }
 }
+/* RESPONSIVE DESIGN */
+
+/* Phones */
+@media screen and (max-width: 600px) {
+    .birthday-container {
+        width: 90%;
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .characters {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .character {
+        width: 85px;
+        height: 100px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+}
+
+/* Tablets and iPads */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+    .birthday-container {
+        width: 85%;
+        padding: 30px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .character {
+        width: 100px;
+        height: 120px;
+    }
+}
+
+/* Laptops and desktops */
+@media screen and (min-width: 1025px) {
+    .birthday-container {
+        max-width: 900px;
+        margin: auto;
+    }
+}
