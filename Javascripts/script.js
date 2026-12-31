@@ -1,4 +1,4 @@
-const birthdayMusic = new Audio("../Assets/Music/happy-birthday.mp3");
+const birthdayMusic = new Audio("Assets/Music/happy-birthday.mp3");
 birthdayMusic.volume = 0.7;
 alert("Javascript is connected!");
 
@@ -23,8 +23,9 @@ document.addEventListener("DOMContentLoaded", function () {
     blowButton.addEventListener("click", function () {
 
         flame.style.display = "none";
-
-birthdayMusic.play();
+        birthdayMusic.play().catch(error => {
+    console.log("Music playback error:", error);
+});
 
         blowButton.textContent = "💗";
 
